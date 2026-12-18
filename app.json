@@ -3,12 +3,12 @@
     {
       "app": "vnmap",
       "name": "VNMap",
-      "version": "1.0.0",
-      "minSupportedVersion": "1.0.0",
+      "version": "1.0.1",
+      "minSupportedVersion": "1.0.1",
       "apkUrl": "https://github.com/binh12A3/vnmap/releases/download/v1.0.1/vnmap-1.0.1.apk",
       "changelog": [
-        "Phiên bản đầu tiên",
-        "test"
+        "Nâng cấp UI",
+        "Thêm các tính năng mới"
       ]
     }
   ]
